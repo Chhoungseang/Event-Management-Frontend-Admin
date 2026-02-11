@@ -1,0 +1,4 @@
+Password123!
+
+admin@example.com
+wathrak@example.com
